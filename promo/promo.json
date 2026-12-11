@@ -1,0 +1,15 @@
+{
+  "title": "Азбука с Манашем",
+  "subtitle": "Учим буквы и играем",
+  "url": "xitromu.github.io/azbuka-manash",
+  "poster": "poster.jpg",
+  "out": "out/Azbuka_Manash_promo_720p.mp4",
+  "scenes": [
+    {"img": "shots/01_menu.jpg", "caption": "33 буквы — по порядку и вразнобой"},
+    {"img": "shots/02_greet.jpg", "caption": "Манаш и Лота встречают малыша"},
+    {"img": "shots/03_letter.jpg", "caption": "Каждая буква — со словом и картинкой"},
+    {"img": "shots/04_find.jpg", "caption": "Найди букву — получи мандаринку"},
+    {"img": "shots/05_mole.jpg", "caption": "Буква выглядывает из норки"},
+    {"img": "shots/06_first.jpg", "caption": "С какой буквы начинается слово?"}
+  ]
+}

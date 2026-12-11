@@ -25,7 +25,9 @@ C:\TST\python.exe -m http.server 8775 --bind 127.0.0.1
 ## Ссылки
 
 - Игра: https://xitromu.github.io/azbuka-manash/
-- Релиз: https://github.com/xitromu/azbuka-manash/releases
+- Последний релиз: https://github.com/xitromu/azbuka-manash/releases/latest
+- Проморолик: https://xitromu.github.io/azbuka-manash/promo/ · файл https://xitromu.github.io/azbuka-manash/promo/out/Azbuka_Manash_promo_720p.mp4
+- Постер: https://xitromu.github.io/azbuka-manash/promo/poster.jpg
 
 ## Файлы
 
@@ -34,6 +36,7 @@ C:\TST\python.exe -m http.server 8775 --bind 127.0.0.1
 | `index.html` | Вся игра: экраны, персонажи SVG, задания, голос и сохранение |
 | `img/manash.png` | Картинка капибары Манаша, используется для иконки |
 | `sw.js` | Офлайн-открытие страницы после первого визита |
+| `promo/` | Постер, снимки экрана, сборка ролика и сам ролик 720×1280 |
 
 ## Проверка
 
